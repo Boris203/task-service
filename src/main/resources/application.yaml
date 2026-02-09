@@ -1,0 +1,19 @@
+spring:
+  application:
+    name: task-tracker
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/taskdb
+    username: task
+    password: task
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+
+  flyway:
+    enabled: true
+
+server:
+  port: 8080
